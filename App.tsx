@@ -141,7 +141,7 @@ const App: React.FC = () => {
           <div className="flex flex-col items-center text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-sm font-medium mb-6">
               <TerminalIcon className="w-4 h-4" />
-              <span>Available for Internship & Roles</span>
+              <span>Available for Jobs & Roles</span>
             </div>
             <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight">
               I build <span className="gradient-text">secure</span> & <br className="hidden md:block" />
